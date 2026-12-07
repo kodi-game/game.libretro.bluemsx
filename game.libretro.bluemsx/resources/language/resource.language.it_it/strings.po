@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.bluemsx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-08-22 08:16+0000\n"
+"PO-Revision-Date: 2026-12-07 11:06+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bluemsx/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "MSX/SVI/ColecoVision/SG-1000 (blueMSX)"
@@ -31,7 +31,7 @@ msgstr "Autori: Daniel Vik, Benoit Delvaux, Tomas Karlsson, Johan van Leur, Rica
 
 msgctxt "#30001"
 msgid "Machine Type (Restart)"
-msgstr "Tipo di macchina (richiede riavvio)"
+msgstr "Tipo di macchina (riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Crop Overscan"
@@ -39,7 +39,7 @@ msgstr "Ritaglia overscan"
 
 msgctxt "#30003"
 msgid "VDP Sync Type (Restart)"
-msgstr "Tipo di sincronizzazione VDP (richiede riavvio)"
+msgstr "Tipo di sincronizzazione VDP (riavvio richiesto)"
 
 msgctxt "#30004"
 msgid "No Sprite Limit"
@@ -47,11 +47,11 @@ msgstr "Nessun limite di sprite"
 
 msgctxt "#30005"
 msgid "Sound YM2413 Enable (Restart)"
-msgstr "Abilita suono YM2413 (richiede riavvio)"
+msgstr "Abilita suono YM2413 (riavvio richiesto)"
 
 msgctxt "#30006"
 msgid "Cart Mapper Type (Restart)"
-msgstr "Tipo di mappatore del carrello (richiede riavvio)"
+msgstr "Tipo di mappatore del carrello (riavvio richiesto)"
 
 msgctxt "#30007"
 msgid "Auto Rewind Cassette"
@@ -75,275 +75,275 @@ msgstr "Usa F12 per eseguire un hard reset e riavviare l'emulazione"
 
 msgctxt "#30012"
 msgid "Additional MSX Sound Cartridge (Restart)"
-msgstr "Cartuccia audio MSX aggiuntiva (richiede riavvio)"
+msgstr "Cartuccia audio MSX aggiuntiva (riavvio richiesto)"
 
 msgctxt "#30014"
 msgid "Real-Time Clock Source (Restart)"
-msgstr "Sorgente dell'orologio in tempo reale (richiede riavvio)"
+msgstr "Sorgente dell'orologio in tempo reale (riavvio richiesto)"
 
 msgctxt "#30015"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30016"
 msgid "Manually select the machine type you would like the core to start in."
-msgstr ""
+msgstr "Seleziona manualmente il tipo di macchina con cui vuoi che il core si avvii."
 
 msgctxt "#30017"
 msgid "Initial time of the emulated real-time clock (MSX2 and later). 'Host Clock' matches your computer's clock. 'Fixed Epoch' always starts at 1985-01-01 00:00:00, making emulation bit-identical between runs for netplay, run-ahead and input replay. The clock advances from emulated time either way."
-msgstr ""
+msgstr "Ora iniziale dell'orologio in tempo reale emulato (MSX2 e successivi). 'Clock dell'host' corrisponde all'orologio del tuo computer. 'Epoca fissa' parte sempre da 1985-01-01 00:00:00, rendendo l'emulazione identica bit per bit tra le esecuzioni per netplay, run-ahead e riproduzione dell'input. In ogni caso l'orologio avanza in base al tempo emulato."
 
 msgctxt "#30018"
 msgid "Host Clock"
-msgstr ""
+msgstr "Clock dell'host"
 
 msgctxt "#30019"
 msgid "Fixed Epoch (deterministic)"
-msgstr ""
+msgstr "Epoca fissa (deterministica)"
 
 msgctxt "#30020"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30021"
 msgid "Forces cropping of overscanned frames"
-msgstr ""
+msgstr "Forza il ritaglio dei fotogrammi con overscan"
 
 msgctxt "#30022"
 msgid "Match the game/machine region frequency to avoid emulated speed issues."
-msgstr ""
+msgstr "Fa corrispondere la frequenza della regione del gioco/macchina per evitare problemi di velocità emulata."
 
 msgctxt "#30023"
 msgid "Remove the 4 sprite per line limit which can reduce or remove sprite flicker in some games."
-msgstr ""
+msgstr "Rimuove il limite di 4 sprite per riga, che può ridurre o eliminare lo sfarfallio degli sprite in alcuni giochi."
 
 msgctxt "#30024"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30025"
 msgid "Awaiting description."
-msgstr ""
+msgstr "In attesa di descrizione."
 
 msgctxt "#30026"
 msgid "Additional MSX sound cartridge to insert to the first free slot."
-msgstr ""
+msgstr "Cartuccia audio MSX aggiuntiva da inserire nel primo slot libero."
 
 msgctxt "#30027"
 msgid "Enable the I/O sound (floppy disk access sound)."
-msgstr ""
+msgstr "Abilita il suono di I/O (suono di accesso al floppy disk)."
 
 msgctxt "#30028"
 msgid "Input"
-msgstr ""
+msgstr "Input"
 
 msgctxt "#30029"
 msgid "Additionally, use the keyboard for the Colecovision 0-9, #, and * buttons. Player 1: 0-9, # is -, and * is =; Player 2: Keypad 0-9, # is /, and * is *. Gamepad mappings also work."
-msgstr ""
+msgstr "Usa inoltre la tastiera per i pulsanti 0-9, # e * del Colecovision. Giocatore 1: 0-9, # è -, e * è =; giocatore 2: tastierino 0-9, # è /, e * è *. Funzionano anche le mappature del gamepad."
 
 msgctxt "#30030"
 msgid "Use key F12 to hard reset and restart emulation like blueMSX standalone"
-msgstr ""
+msgstr "Usa il tasto F12 per un reset completo e per riavviare l'emulazione come in blueMSX standalone"
 
 msgctxt "#30031"
 msgid "Advanced"
-msgstr ""
+msgstr "Avanzato"
 
 msgctxt "#30032"
 msgid "When a ROM game or application is in the database, the emulator uses the databases to apply the correct mapper. If the sha1 value of a dump is not yet in the databases, it uses an automatic mapper detection system, but it can fail in some cases. In this situation, you can manually select the correct mapper."
-msgstr ""
+msgstr "Quando un gioco o applicazione ROM è nel database, l'emulatore usa i database per applicare il mapper corretto. Se il valore sha1 di un dump non è ancora nei database, usa un sistema automatico di rilevamento del mapper, che in alcuni casi può fallire. In questa situazione puoi selezionare manualmente il mapper corretto."
 
 msgctxt "#30033"
 msgid "Patch the NTSC Colecovision ROM for fast booting (3.3s)"
-msgstr ""
+msgstr "Applica una patch alla ROM NTSC del Colecovision per un avvio rapido (3,3 s)"
 
 msgctxt "#30034"
 msgid "MSX"
-msgstr ""
+msgstr "MSX"
 
 msgctxt "#30035"
 msgid "MSXturboR"
-msgstr ""
+msgstr "MSXturboR"
 
 msgctxt "#30036"
 msgid "MSX2"
-msgstr ""
+msgstr "MSX2"
 
 msgctxt "#30037"
 msgid "MSX2+"
-msgstr ""
+msgstr "MSX2+"
 
 msgctxt "#30038"
 msgid "SEGA - SG-1000"
-msgstr ""
+msgstr "SEGA - SG-1000"
 
 msgctxt "#30039"
 msgid "SEGA - SC-3000"
-msgstr ""
+msgstr "SEGA - SC-3000"
 
 msgctxt "#30040"
 msgid "SEGA - SF-7000"
-msgstr ""
+msgstr "SEGA - SF-7000"
 
 msgctxt "#30041"
 msgid "SVI - Spectravideo SVI-318"
-msgstr ""
+msgstr "SVI - Spectravideo SVI-318"
 
 msgctxt "#30042"
 msgid "SVI - Spectravideo SVI-328"
-msgstr ""
+msgstr "SVI - Spectravideo SVI-328"
 
 msgctxt "#30043"
 msgid "SVI - Spectravideo SVI-328 MK2"
-msgstr ""
+msgstr "SVI - Spectravideo SVI-328 MK2"
 
 msgctxt "#30044"
 msgid "ColecoVision"
-msgstr ""
+msgstr "ColecoVision"
 
 msgctxt "#30045"
 msgid "Coleco (Spectravideo SVI-603)"
-msgstr ""
+msgstr "Coleco (Spectravideo SVI-603)"
 
 msgctxt "#30046"
 msgid "50Hz"
-msgstr ""
+msgstr "50Hz"
 
 msgctxt "#30047"
 msgid "60Hz"
-msgstr ""
+msgstr "60Hz"
 
 msgctxt "#30048"
 msgid "scc"
-msgstr ""
+msgstr "scc"
 
 msgctxt "#30049"
 msgid "sccexpanded"
-msgstr ""
+msgstr "sccexpanded"
 
 msgctxt "#30050"
 msgid "sccmirrored"
-msgstr ""
+msgstr "sccmirrored"
 
 msgctxt "#30051"
 msgid "sccplus"
-msgstr ""
+msgstr "sccplus"
 
 msgctxt "#30052"
 msgid "snatcher"
-msgstr ""
+msgstr "snatcher"
 
 msgctxt "#30053"
 msgid "sdsnatcher"
-msgstr ""
+msgstr "sdsnatcher"
 
 msgctxt "#30054"
 msgid "Normal"
-msgstr ""
+msgstr "Normale"
 
 msgctxt "#30055"
 msgid "mirrored"
-msgstr ""
+msgstr "speculare"
 
 msgctxt "#30056"
 msgid "basic"
-msgstr ""
+msgstr "base"
 
 msgctxt "#30057"
 msgid "0x4000"
-msgstr ""
+msgstr "0x4000"
 
 msgctxt "#30058"
 msgid "0xC000"
-msgstr ""
+msgstr "0xC000"
 
 msgctxt "#30059"
 msgid "ascii8"
-msgstr ""
+msgstr "ascii8"
 
 msgctxt "#30060"
 msgid "ascii8sram"
-msgstr ""
+msgstr "ascii8sram"
 
 msgctxt "#30061"
 msgid "ascii16"
-msgstr ""
+msgstr "ascii16"
 
 msgctxt "#30062"
 msgid "ascii16sram"
-msgstr ""
+msgstr "ascii16sram"
 
 msgctxt "#30063"
 msgid "ascii16nf"
-msgstr ""
+msgstr "ascii16nf"
 
 msgctxt "#30064"
 msgid "konami4"
-msgstr ""
+msgstr "konami4"
 
 msgctxt "#30065"
 msgid "konami4nf"
-msgstr ""
+msgstr "konami4nf"
 
 msgctxt "#30066"
 msgid "konami5"
-msgstr ""
+msgstr "konami5"
 
 msgctxt "#30067"
 msgid "konamisynth"
-msgstr ""
+msgstr "konamisynth"
 
 msgctxt "#30068"
 msgid "korean80"
-msgstr ""
+msgstr "korean80"
 
 msgctxt "#30069"
 msgid "korean90"
-msgstr ""
+msgstr "korean90"
 
 msgctxt "#30070"
 msgid "korean126"
-msgstr ""
+msgstr "korean126"
 
 msgctxt "#30071"
 msgid "MegaFlashRomScc"
-msgstr ""
+msgstr "MegaFlashRomScc"
 
 msgctxt "#30072"
 msgid "MegaFlashRomSccPlus"
-msgstr ""
+msgstr "MegaFlashRomSccPlus"
 
 msgctxt "#30073"
 msgid "SegaBasic"
-msgstr ""
+msgstr "SegaBasic"
 
 msgctxt "#30074"
 msgid "SG1000"
-msgstr ""
+msgstr "SG1000"
 
 msgctxt "#30075"
 msgid "SG1000Castle"
-msgstr ""
+msgstr "SG1000Castle"
 
 msgctxt "#30076"
 msgid "SG1000RamA"
-msgstr ""
+msgstr "SG1000RamA"
 
 msgctxt "#30077"
 msgid "SG1000RamB"
-msgstr ""
+msgstr "SG1000RamB"
 
 msgctxt "#30078"
 msgid "SC3000"
-msgstr ""
+msgstr "SC3000"
 
 msgctxt "#30079"
 msgid "SC3000MultiCart"
-msgstr ""
+msgstr "SC3000MultiCart"
 
 msgctxt "#30080"
 msgid "SC3000MegaCart"
-msgstr ""
+msgstr "SC3000MegaCart"
 
 #~ msgctxt "#30013"
 #~ msgid "SunriseIDE Enable (Restart)"
