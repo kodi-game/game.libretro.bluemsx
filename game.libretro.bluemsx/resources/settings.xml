@@ -47,6 +47,17 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
+				<setting id="bluemsx_sunriseide_enable" type="string" label="30013" help="30081">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
 			</group>
 		</category>
 		<category id="video" label="30020">
