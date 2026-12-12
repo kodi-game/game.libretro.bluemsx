@@ -77,6 +77,10 @@ msgctxt "#30012"
 msgid "Additional MSX Sound Cartridge (Restart)"
 msgstr "Ytterligare MSX-ljudkassett (kräver omstart)"
 
+msgctxt "#30013"
+msgid "SunriseIDE Enable (Restart)"
+msgstr "Aktivera SunriseIDE (kräver omstart)"
+
 msgctxt "#30014"
 msgid "Real-Time Clock Source (Restart)"
 msgstr "Källa för realtidsklocka (kräver omstart)"
@@ -345,9 +349,9 @@ msgctxt "#30080"
 msgid "SC3000MegaCart"
 msgstr "SC3000MegaCart"
 
-#~ msgctxt "#30013"
-#~ msgid "SunriseIDE Enable (Restart)"
-#~ msgstr "Aktivera SunriseIDE (kräver omstart)"
+msgctxt "#30081"
+msgid "Enable SunriseIDE hard drive support. When enabled, disk images will be loaded as IDE hard drives and SUNRISEIDE.rom will be automatically inserted."
+msgstr ""
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
