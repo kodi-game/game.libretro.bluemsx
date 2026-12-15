@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.bluemsx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-07 11:06+0000\n"
+"PO-Revision-Date: 2026-12-15 11:51+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bluemsx/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "MSX/SVI/ColecoVision/SG-1000 (blueMSX)"
@@ -51,7 +51,7 @@ msgstr "Abilita suono YM2413 (riavvio richiesto)"
 
 msgctxt "#30006"
 msgid "Cart Mapper Type (Restart)"
-msgstr "Tipo di mappatore del carrello (riavvio richiesto)"
+msgstr "Tipo di mapper della cartuccia (riavvio richiesto)"
 
 msgctxt "#30007"
 msgid "Auto Rewind Cassette"
@@ -67,11 +67,11 @@ msgstr "Mappatura tastiera Colecovision"
 
 msgctxt "#30010"
 msgid "Patch Colecovision ROM Fast Boot (Close Content)"
-msgstr "Patch Colecovision ROM Fast Boot (chiudi contenuto)"
+msgstr "Patch per avvio rapido della ROM Colecovision (chiudi il contenuto)"
 
 msgctxt "#30011"
 msgid "Use F12 to hard reset and restart emulation"
-msgstr "Usa F12 per eseguire un hard reset e riavviare l'emulazione"
+msgstr "Usa F12 per eseguire una reimpostazione completa e riavviare l'emulazione"
 
 msgctxt "#30012"
 msgid "Additional MSX Sound Cartridge (Restart)"
@@ -79,7 +79,7 @@ msgstr "Cartuccia audio MSX aggiuntiva (riavvio richiesto)"
 
 msgctxt "#30013"
 msgid "SunriseIDE Enable (Restart)"
-msgstr "Abilita SunriseIDE (richiede riavvio)"
+msgstr "Abilita SunriseIDE (riavvio richiesto)"
 
 msgctxt "#30014"
 msgid "Real-Time Clock Source (Restart)"
@@ -147,7 +147,7 @@ msgstr "Usa inoltre la tastiera per i pulsanti 0-9, # e * del Colecovision. Gioc
 
 msgctxt "#30030"
 msgid "Use key F12 to hard reset and restart emulation like blueMSX standalone"
-msgstr "Usa il tasto F12 per un reset completo e per riavviare l'emulazione come in blueMSX standalone"
+msgstr "Usa il tasto F12 per una reimpostazione completa e per riavviare l'emulazione come in blueMSX standalone"
 
 msgctxt "#30031"
 msgid "Advanced"
@@ -351,7 +351,7 @@ msgstr "SC3000MegaCart"
 
 msgctxt "#30081"
 msgid "Enable SunriseIDE hard drive support. When enabled, disk images will be loaded as IDE hard drives and SUNRISEIDE.rom will be automatically inserted."
-msgstr ""
+msgstr "Abilita il supporto per il disco rigido SunriseIDE. Quando abilitato, le immagini disco verranno caricate come dischi rigidi IDE e SUNRISEIDE.rom verrà inserita automaticamente."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
